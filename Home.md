@@ -9,7 +9,11 @@
 
 #下载地址:
 
-https://github.com/Houmura/GG_MY_FRIEND/blob/master/GG_MY_FRIEND.exe
+https://github.com/Houmura/GG_MY_FRIEND/archive/master.zip
 
 
-2019.2.1
+新版本 1.1
+
+>修复了运行程序时提示“缺少运行的dll”之类的错误
+
+2019.6.11
